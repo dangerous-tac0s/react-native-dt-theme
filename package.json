@@ -1,6 +1,6 @@
 {
   "name": "react-native-dt-theme",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Dangerous Things design system for React Native with React Native Paper (Expo compatible)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
