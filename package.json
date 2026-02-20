@@ -1,6 +1,6 @@
 {
   "name": "react-native-dt-theme",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "description": "Dangerous Things design system for React Native with React Native Paper (Expo compatible)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -51,6 +51,6 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/dangerous-things/react-native-dt-theme"
+    "url": "https://github.com/dangerous-tac0s/react-native-dt-theme"
   }
 }
